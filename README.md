@@ -75,7 +75,7 @@ I enjoy creating and experimenting with different kinds of projects, including:
 Check out my Minecraft projects and creations on Modrinth!
 
 <p>
-  <a href="https://modrinth.com/user/YOUR_MODRINTH_USERNAME">
+  <a href="https://modrinth.com/user/Arza707">
     <img src="https://img.shields.io/badge/Modrinth-Explore_My_Projects-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white" />
   </a>
 </p>
